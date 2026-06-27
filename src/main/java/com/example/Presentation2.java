@@ -6,13 +6,7 @@ import org.springframework.context.ApplicationContext;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 import util.HibernateConfig;
 
-import dao.IDao;
-import entities.Product;
-import org.springframework.context.ApplicationContext;
-import org.springframework.context.annotation.AnnotationConfigApplicationContext;
-import util.HibernateConfig;
-
-    public class Main {
+public class Presentation2{
         public static void main(String[] args) {
             ApplicationContext context = new AnnotationConfigApplicationContext(HibernateConfig.class);
 
